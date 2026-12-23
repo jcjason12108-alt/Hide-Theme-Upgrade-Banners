@@ -3,9 +3,9 @@
  * Plugin Name: Hide Theme Upgrade Banners
  * Plugin URI: https://github.com/jcjason12108-alt/Hide-Theme-Upgrade-Banners/
  * Description: Safely hides Ovation / Space Exploration upgrade banners in wp-admin and the logged-in admin bar.
- * Version: 1.1.0
+ * Version: 1.1.1
  * Requires at least: 6.0
- * Tested up to: 7.0
+ * Tested up to: 7.2
  * Requires PHP: 7.4
  * Author: Jason Cox
  * Author URI: https://github.com/jcjason12108-alt
@@ -20,7 +20,7 @@ if (!defined('ABSPATH')) {
 }
 
 if (!defined('HTU_VERSION')) {
-    define('HTU_VERSION', '1.1.0');
+    define('HTU_VERSION', '1.1.1');
 }
 
 require_once __DIR__ . '/plugin-update-checker/plugin-update-checker.php';
@@ -99,18 +99,6 @@ function htu_hide_theme_upgrade_banner_css() {
         #adminmenu a[href*="space-exploration-pro"],
         #adminmenu a[href*="ovation-elements-pro"],
         #adminmenu a[href*="ovationthemes.com/products/ovation-elements-pro"] {
-            display: none !important;
-        }
-
-        /*
-         * Hide red notification bubbles on OT Elements menu area.
-         */
-        #adminmenu li:has(a[href*="page=ovation_elements"]) .update-plugins,
-        #adminmenu li:has(a[href*="page=ovation_elements"]) .awaiting-mod,
-        #adminmenu li:has(a[href*="page=select-template"]) .update-plugins,
-        #adminmenu li:has(a[href*="page=select-template"]) .awaiting-mod,
-        #adminmenu li:has(a[href*="post_type=ova_elems"]) .update-plugins,
-        #adminmenu li:has(a[href*="post_type=ova_elems"]) .awaiting-mod {
             display: none !important;
         }
 
