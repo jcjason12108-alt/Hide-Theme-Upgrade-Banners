@@ -2,9 +2,9 @@
 Contributors: Jason Cox
 Tags: admin, theme, banners, notices, upgrade banners
 Requires at least: 6.0
-Tested up to: 7.0
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.1.0
+Stable tag: 1.1.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -26,13 +26,17 @@ https://github.com/jcjason12108-alt/Hide-Theme-Upgrade-Banners/
 
 = Does this require GitHub Releases? =
 
-No. Version 1.1.0 uses branch-only update checks directly from the `main` branch and does not require GitHub Releases.
+No. The plugin uses branch-only update checks directly from the `main` branch and does not require GitHub Releases.
 
 = Can a private GitHub repository be used? =
 
 Yes. Define `HIDE_THEME_UPGRADE_BANNERS_GITHUB_TOKEN` as a constant or environment variable. The generic `PLUGIN_UPDATE_GITHUB_TOKEN` constant or environment variable is also supported as a fallback.
 
 == Changelog ==
+
+= 1.1.1 =
+* Verified activation and banner CSS on WordPress 7.2.
+* Kept WordPress admin menu update and comment count badges visible.
 
 = 1.1.0 =
 * Added Plugin Update Checker 5.7 for automatic updates from GitHub.
